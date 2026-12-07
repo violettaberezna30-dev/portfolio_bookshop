@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Дашборд — Облік продажів та каталогу книгарні</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <div class="layout">
+    <header class="layout__header">
+      <h1>Дашборд: Облік продажів та каталогу книгарні</h1>
+    </header>
+
+    <aside class="layout__sidebar">
+      <nav aria-label="Розділи дашборду">
+        <ul>
+          <li><a href="#">Огляд</a></li>
+          <li><a href="#">Каталог</a></li>
+          <li><a href="#">Звіти</a></li>
+          <li><a href="index.html">← До портфоліо</a></li>
+        </ul>
+      </nav>
+      <nav>
+  <a href="#about">Про мене</a>
+  <a href="#projects">Проєкти</a>
+  <a href="#contact">Контакти</a>
+  <a href="dashboard.html">Дашборд</a>
+</nav>
+    </aside>
+
+    <main class="layout__main">
+      <section class="cards" aria-label="Ключові показники книгарні">
+        <article class="card card--wide">
+          <h2>Динаміка продажів книг за тиждень (Пн–Нд)</h2>
+          <div class="chart" role="img" aria-label="Стовпчикова діаграма продажів книг за сім днів">
+            <span style="--h: 45%" title="Понеділок: 45%"></span>
+            <span style="--h: 65%" title="Вівторок: 65%"></span>
+            <span style="--h: 55%" title="Середа: 55%"></span>
+            <span style="--h: 80%" title="Четвер: 80%"></span>
+            <span style="--h: 95%" title="П'ятниця: 95%"></span>
+            <span style="--h: 100%" title="Субота: 100%"></span>
+            <span style="--h: 75%" title="Неділя: 75%"></span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2>Продано примірників</h2>
+          <p class="card__value">1 240</p>
+        </article>
+
+        <article class="card">
+          <h2>Постійні читачі</h2>
+          <p class="card__value">68 %</p>
+        </article>
+
+        <article class="card card--tall">
+          <h2>Середній рейтинг видань</h2>
+          <p class="card__value">4,9 ★</p>
+          <p class="card__note">На основі 415 перевірених відгуків покупців каталогу за поточний квартал</p>
+        </article>
+
+        <article class="card">
+          <h2>Середній чек замовлення</h2>
+          <p class="card__value">640 ₴</p>
+        </article>
+
+        <article class="card">
+          <h2>Найменувань у каталозі</h2>
+          <p class="card__value">3 480</p>
+        </article>
+
+        <article class="card">
+          <h2>Новинок за місяць</h2>
+          <p class="card__value">42</p>
+        </article>
+
+        <article class="card">
+          <h2>Активних передзамовлень</h2>
+          <p class="card__value">95</p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="layout__footer">
+      <p>© 2026 Соколовський Ярослав · Група СОІ-24-1 · Лабораторна робота № 5</p>
+    </footer>
+  </div>
+</body>
+</html>
