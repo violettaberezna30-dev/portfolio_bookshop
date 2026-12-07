@@ -161,7 +161,53 @@ body {
 }
 
 /* Планшетний брейкпоінт (Варіант № 3 — 800px, бічна панель ЛІВОРУЧ) */
-@media (min-width: 800px) {
+@media (min-width: 800px)
+{
+    /* === Стилі для Лабораторної роботи № 6 (Конвертер і Каталог) === */
+#conv-result,
+#summary {
+  margin-top: var(--spacing-md, 16px);
+  padding: var(--spacing-sm, 8px) var(--spacing-md, 16px);
+  background-color: var(--color-surface, #ffffff);
+  border-left: 4px solid var(--color-accent, #6D4C41);
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-sm, 8px);
+  margin-bottom: var(--spacing-md, 16px);
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--color-surface, #ffffff);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th,
+td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+  background-color: var(--color-primary, #1f3b57);
+  color: #ffffff;
+}
+
+tbody tr:hover {
+  background-color: #f8fafc; }
+
   .layout {
     grid-template-columns: 240px 1fr;
     grid-template-rows: auto 1fr auto;
